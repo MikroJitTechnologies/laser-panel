@@ -43,6 +43,27 @@ General sheets are in [`laser-test/files/`](laser-test/files), named `<laser>-<s
 | D | Lines and small text | Sharpness and focus |
 | E | Kerf and slot fit (cut materials) | The slot that fits your part |
 
+## Extra tests
+
+Ten more 100 x 100 mm sheets for CO2 and diode lasers, in [`laser-test/files/extra/`](laser-test/files/extra).
+
+![Extra test sheets](images/test-extra.png)
+
+| File name | Tests |
+|---|---|
+| `ramp` | 20 power steps at one speed |
+| `matrix` | 5 x 5 engrave speed and power grid |
+| `focus` | Focus height, using a tilted board |
+| `size` | Dimensional accuracy: frame, circle, diagonals |
+| `offset` | Bidirectional scan alignment |
+| `corners` | Corner quality and acceleration |
+| `text` | Smallest readable text |
+| `comb` | Slot fit around the material thickness |
+| `finger` | Finger joint kerf compensation |
+| `hinge` | Living hinge line spacing |
+
+Change settings with `python3 extra_tests.py --laser co2 --thickness 3 --cut 15,45 --engrave 300,20 --out my`.
+
 ## Make your own
 
 Python 3.8 or newer, no extra packages.
