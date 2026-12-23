@@ -1,1 +1,1 @@
-﻿date / วันที่,machine / เครื่อง,laser type,watt,material / วัสดุ,thickness mm,engrave speed mm/s,engrave power %,interval mm,cut speed mm/s,cut power %,passes,kerf mm,best slot mm,notes / หมายเหตุ
+date,machine,laser type,watt,material,thickness mm,engrave speed mm/s,engrave power %,interval mm,cut speed mm/s,cut power %,passes,kerf mm,best slot mm,notes

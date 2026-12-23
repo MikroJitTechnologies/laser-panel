@@ -15,12 +15,12 @@ for laser, mats in L.MATERIALS.items():
         rng = lambda v: f'{min(v)}-{max(v)}'
         cut = 'engrave only' if P['engrave_only'] else f"{rng(P['cs'])} / {rng(P['cp'])}%"
         rows.append(f"| {laser} | `{key}` | {t} | {rng(P['es'])} / {rng(P['ep'])}% | {cut} |")
-open(f'{here}/MATERIALS.md', 'w').write('''# วัสดุ / Materials (coarse sweep ranges)
+open(f'{here}/MATERIALS.md', 'w').write('''# Material presets (coarse sweep ranges)
 
-ค่าประมาณสำหรับ CO2 60 W และไดโอด 10 W **ยังไม่เคยทดสอบ** ตรวจว่าวัสดุปลอดภัยก่อนยิงเสมอ
-Estimates for a 60 W CO2 and a 10 W diode laser. **Untested.** Confirm the material is safe first.
+Estimates for a 60 W CO2 and a 10 W diode laser. **Untested.** Confirm that your material is safe first ([SAFETY](../SAFETY.md)).
+Cells show speed in mm/s, then power.
 
-| laser | material | mm | engrave mm/s / power | cut mm/s / power |
+| Laser | Material | Thickness (mm) | Engrave | Cut |
 |---|---|---|---|---|
 ''' + '\n'.join(rows) + '\n')
 print(len(rows), 'materials')

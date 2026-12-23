@@ -1,9 +1,9 @@
-# วัสดุ / Materials (coarse sweep ranges)
+# Material presets (coarse sweep ranges)
 
-ค่าประมาณสำหรับ CO2 60 W และไดโอด 10 W **ยังไม่เคยทดสอบ** ตรวจว่าวัสดุปลอดภัยก่อนยิงเสมอ
-Estimates for a 60 W CO2 and a 10 W diode laser. **Untested.** Confirm the material is safe first.
+Estimates for a 60 W CO2 and a 10 W diode laser. **Untested.** Confirm that your material is safe first ([SAFETY](../SAFETY.md)).
+Cells show speed in mm/s, then power.
 
-| laser | material | mm | engrave mm/s / power | cut mm/s / power |
+| Laser | Material | Thickness (mm) | Engrave | Cut |
 |---|---|---|---|---|
 | co2 | `acrylic` | 6 | 150-525 / 9-22% | 4.5-18 / 45-75% |
 | co2 | `plywood` | 3 | 150-525 / 12-30% | 7.5-30 / 34-56% |

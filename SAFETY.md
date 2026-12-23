@@ -1,20 +1,28 @@
-# วัสดุห้ามยิง / Do not laser these
+# Safety
 
-รายการนี้ไม่ครบทุกชนิด ของที่ไม่รู้ส่วนประกอบให้ถือว่าห้าม / Not exhaustive: unknown means no.
+## Every run
 
-| วัสดุ / Material | เหตุผล / Why |
+- Never leave a running laser unattended. Keep a fire extinguisher within reach.
+- Wear eyewear rated for your laser's wavelength, especially with open diode machines.
+- Use fume extraction.
+
+## Do not laser these
+
+This list is not exhaustive. Treat any unknown material as unsafe.
+
+| Material | Reason |
 |---|---|
-| PVC, ไวนิล, หนังเทียม, PVB | ก๊าซคลอรีน/กัดกร่อน / chlorine, corrosive |
-| PTFE (เทฟลอน), นีโอพรีน | ก๊าซพิษ / toxic gases |
-| ABS | ไอพิษ ละลาย / toxic fumes, melts |
-| โพลีคาร์บอเนต / polycarbonate | ติดไฟ ไหม้ / fire |
-| โฟมพอลิสไตรีน, โฟม PP, HDPE | ติดไฟ หลอมละลาย / fire, melting |
-| ไฟเบอร์กลาส, คาร์บอนไฟเบอร์, แผ่น PCB, อีพ็อกซี, ฟีนอลิก | ไอพิษ / toxic fumes |
-| หนังฟอกโครม / chrome-tanned leather | ไอพิษ / toxic fumes |
-| ไม้อัดน้ำยา / treated wood | ไอพิษ / toxic fumes |
-| โลหะชุบสังกะสี, เบริลเลียม | ไอโลหะพิษ / toxic metal fumes |
-| โลหะเปลือย กระจกเงา / bare or mirrored metal | ลำแสงสะท้อน / reflections |
+| PVC, vinyl, faux leather, PVB | Chlorine and corrosive gases |
+| PTFE (Teflon), neoprene | Toxic gases |
+| ABS | Toxic fumes, melts |
+| Polycarbonate | Burns and catches fire |
+| Polystyrene foam, polypropylene foam, HDPE | Fire and melting |
+| Fiberglass, carbon fiber, circuit boards, epoxy, phenolic | Toxic fumes |
+| Chrome-tanned leather | Toxic fumes |
+| Pressure-treated wood | Toxic fumes |
+| Galvanized metal, beryllium | Toxic metal fumes |
+| Bare or mirrored metal | Reflects the beam |
 
-หินและเซรามิกที่มีความชื้นหรือรูพรุนอาจแตกกระเด็น / Damp or porous stone and ceramic can burst.
+Damp or porous stone and ceramic can burst.
 
-อ้างอิง / References: [Stanford](https://making.stanford.edu/sites/g/files/sbiybj23361/files/media/file/laser_cuttable_materials_0.pdf) · [UVic](https://uvic.ca/ohse/assets/docs/radiation/laser-cutter-materials.pdf) · [Univ. of Colorado](https://www.colorado.edu/ehs/laser-cutters)
+References: [Stanford](https://making.stanford.edu/sites/g/files/sbiybj23361/files/media/file/laser_cuttable_materials_0.pdf), [University of Victoria](https://uvic.ca/ohse/assets/docs/radiation/laser-cutter-materials.pdf), [University of Colorado](https://www.colorado.edu/ehs/laser-cutters)
